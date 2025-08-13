@@ -1,0 +1,85 @@
+.bodybg{
+    background-color: black;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+}
+.headerOne{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.headerOne>img{
+    width: 20%;
+}
+.headerOne>.navBar>ul{
+    display: flex;
+    flex-direction: row;
+    gap:100px;
+    margin-top: 40px;
+
+}
+.headerOne>.navBar>ul>li{
+    list-style-type: none;
+}
+.headerOne>.navBar>ul>li>a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+
+.headerOne>.navBar>ul>li>a:hover{
+    text-decoration: underline;
+    color: orange;
+}
+
+
+.btn-contact{
+    border: 1px solid orange;
+    padding: 10px 20px;
+    color: orange;
+}
+.btn-contact:hover{
+    color: white;
+    border: 1px solid white;
+}
+.sectionOne{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+}
+.sectionOne>.divOne{
+    margin-left: 5%;
+    margin-top: 100px;
+    
+}
+.sectionOne>.divOne>h3{
+    font-size: 15px;
+}
+.sectionOne>.divOne>h3>span{
+    color: orange;
+    
+}
+.sectionOne>.divOne>h1{
+    font-size: 30px;
+}
+.sectionOne>.divOne>h1>span{
+    color: orange;
+}
+.btn-CV{
+    border: 1px solid orange;
+    background-color: black;
+    padding: 10px 20px;
+}
+.btn-CV>a{
+    text-decoration: none;
+    color: orange;
+    font-size: 30px;
+}
+.sectionOne>.divTwo{
+    
+}
+.sectionOne>.divTwo>img{
+    width: 50vw;
+}
