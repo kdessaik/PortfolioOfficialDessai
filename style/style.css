@@ -77,9 +77,111 @@
     color: orange;
     font-size: 30px;
 }
-.sectionOne>.divTwo{
-    
-}
+
 .sectionOne>.divTwo>img{
     width: 50vw;
+}
+.sectionTwo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 10%;
+    margin-top: 100px;
+}
+.sectionTwo>.divOne>img{
+    width: 30vw;
+    margin-top: 100px;
+    
+    margin-left: 20%;
+}
+.sectionTwo>.divTwo{
+    width: 35%;
+}
+.sectionTwo>.divTwo>h1{
+    
+}
+.sectionTwo>.divTwo>h3{
+    color: orange;
+    font-size: 23px;
+}
+.sectionTwo>.divTwo>p{
+    font-size: 20px;
+}
+.sectionTwo>.divTwo>button{
+    color: orange;
+    border: 1px solid orange;
+    padding: 10px 20px;
+    background-color:rgba(127, 255, 212, 0);
+    font-size: 25px;
+}
+.sectionTwo>.divTwo>button:hover{
+    border: 0px;
+    color: white;
+    cursor: pointer;
+    background-color:rgb(68, 68, 68);
+}
+.sectionThree{
+    margin-top:100px;
+    
+
+    
+}
+.sectionThree>.divTwo{
+    display: flex;
+    flex-direction: row;
+   
+    font-size: 20px;
+   
+    
+    
+    
+}
+.sectionThree>.divTwo>div{
+    background-color: rgb(71, 71, 71);
+    border-radius: 10px;
+    border-top: 4px solid orange;
+    width: 25% ;
+    height:350px;
+    padding: 0% 2% ;
+    padding-bottom: 100px;
+    text-align: center;
+    
+
+}
+.sectionThree>.divOne>h1{
+text-align: center;    
+}
+
+.sectionThree>.divTwo>div>button{
+   color: orange;
+    border: 1px solid orange;
+    padding: 10px 20px;
+    background-color:rgba(127, 255, 212, 0);
+    font-size: 25px;
+    margin-top: 100px; 
+}
+.sectionThree>.divTwo>div>button:hover{
+   border: 0px;
+    color: white;
+    cursor: pointer;
+    background-color:rgb(68, 68, 68); 
+}
+
+.sectionThree>.divTwo>div>p{
+    margin-top: 50px;
+    max-height:100px ;
+}
+.sectionThree>.divTwo>div>h1{
+    margin-top: 50px;
+    font-size: 25px;
+    color: orange;
+}
+
+
+
+.sectionThree>.divTwo>.subDivOne{
+    margin-left: 4%;
+}
+.sectionThree>.divTwo>.subDivThree{
+    margin-right: 4%;
 }
